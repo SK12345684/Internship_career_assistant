@@ -1,4 +1,4 @@
-# Education_career_AIassistant
+# Education_career_AI Assistant
 A chatbot that helps students with internship, career guidance, resume building, and job preparation
 gh repo clone SK12345684/Internship_career_assistant
 <!DOCTYPE html>
